@@ -1,0 +1,47 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+
+.nav a{
+    color: white;
+    justify-content: space-between;
+    text-align: center;
+    text-decoration: none;
+    padding: 20px;
+}
+.header{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(241, 234, 234);
+    background-color: rgb(153, 15, 22);
+    padding: 10px;
+}
+.header .bn{
+    text-decoration: none;
+    color: white;
+}
+.header img{
+    width: 40px;
+    height: 40px;
+    border-radius: 30px;
+}
+.heroimg{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    background-color: rgb(88, 99, 66);
+    padding: 100px;
+}
+.heroimg img{
+    width: 25%;
+    height: auto;
+}
+.text button{
+    padding: 10px;
+    background-color: brown;
+    color: white;
+    border: none;
+}
